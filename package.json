@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-dave-stastny",
+  "version": "1.0.0",
+  "description": "Personal portfolio of Dave Šťastný — Full-Stack Developer",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx live-server --port=3000 --open=index.html",
+    "start": "npx live-server --port=3000"
+  },
+  "keywords": ["portfolio", "typescript", "react", "developer"],
+  "author": "Dave Šťastný",
+  "private": true
+}
