@@ -624,7 +624,7 @@ body {
 .project-card:hover::after { opacity: 1; }
 
 .project-card.featured {
-  grid-column: span 2;
+  grid-column: span 1;
   border-color: rgba(59,130,246,.25);
   background: linear-gradient(135deg, rgba(59,130,246,.05), rgba(139,92,246,.05));
 }
