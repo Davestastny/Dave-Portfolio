@@ -136,11 +136,9 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
 (function initTyped() {
   const el    = document.getElementById('typedText');
   const texts = [
-    'Student & Developer',
-    'React Enthusiast',
-    'TypeScript Lover',
-    'Problem Solver',
-    'C# / .NET Builder',
+    'Angular developer',
+    'C# / .NET developer',
+    'Software Engineering student',
   ];
   let tIdx = 0, cIdx = 0, deleting = false;
 
@@ -257,23 +255,6 @@ const sectionObserver = new IntersectionObserver(entries => {
   });
 }, { threshold: 0.4 });
 sections.forEach(s => sectionObserver.observe(s));
-
-
-/* ─── 10. CONTACT FORM ──────────────────────────────────────── */
-function handleFormSubmit(e) {
-  e.preventDefault();
-  const form    = document.getElementById('contactForm');
-  const success = document.getElementById('formSuccess');
-  const btn     = form.querySelector('button[type=submit]');
-
-  btn.innerHTML = '<span>Sending...</span>';
-  btn.disabled  = true;
-
-  setTimeout(() => {
-    form.style.display = 'none';
-    success.classList.add('show');
-  }, 1400);
-}
 
 
 /* ─── 11. SVG GRADIENT FOR AVATAR RING ──────────────────────── */
