@@ -12,10 +12,6 @@
 </head>
 <body>
 
-  <!-- ========== CURSOR ========== -->
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-follower" id="cursorFollower"></div>
-
   <!-- ========== PAGE TRANSITION OVERLAY ========== -->
   <div class="page-transition" id="pageTransition"></div>
 
@@ -146,9 +142,9 @@
             Outside of school it's mostly sport: football, Muay Thai and the gym.
           </p>
           <div class="about-chips">
-            <span class="chip">⚽ Football</span>
-            <span class="chip">🥊 Muay Thai</span>
-            <span class="chip">🏋️ Gym</span>
+            <span class="chip">Football</span>
+            <span class="chip">Muay Thai</span>
+            <span class="chip">Gym</span>
           </div>
           <div class="about-actions">
             <a href="mailto:davestastny@email.cz" class="btn btn-outline">
@@ -235,16 +231,19 @@
 
         <div class="project-card featured reveal-up" style="--delay: 0ms">
           <div class="project-glow"></div>
+          <div class="project-visual visual-minute">
+            <div class="project-featured-badge">Latest</div>
+            <div class="flow"><span>Blazor</span><i aria-hidden="true">→</i><span>Web API</span><i aria-hidden="true">→</i><span>PostgreSQL</span></div>
+            <small>live order updates over SSE</small>
+          </div>
           <div class="project-header">
-            <div class="project-icon">🍽️</div>
+            <h3 class="project-title">UTB.Minute</h3>
             <div class="project-links">
               <a href="https://github.com/Davestastny/UTB.Minute" target="_blank" rel="noopener" title="Source Code">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
               </a>
             </div>
           </div>
-          <div class="project-featured-badge">Latest</div>
-          <h3 class="project-title">UTB.Minute</h3>
           <p class="project-desc">Canteen ordering system split into services: a Web API, an admin app for the canteen staff and a client for students and cooks. Orders update live over Server-Sent Events, login and roles go through Keycloak, and there are 22 integration tests against a real database. Semester project.</p>
           <div class="project-tags">
             <span class="tag csharp">.NET Aspire</span>
@@ -256,15 +255,18 @@
 
         <div class="project-card reveal-up" style="--delay: 100ms">
           <div class="project-glow"></div>
+          <div class="project-visual visual-team">
+            <div class="flow"><span>Admin</span><span>Coach</span><span>Player</span></div>
+            <small>separate roles, one app</small>
+          </div>
           <div class="project-header">
-            <div class="project-icon">⚽</div>
+            <h3 class="project-title">SportsTeamManager</h3>
             <div class="project-links">
               <a href="https://github.com/Davestastny/SportsTeamManager" target="_blank" rel="noopener" title="Source Code">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
               </a>
             </div>
           </div>
-          <h3 class="project-title">SportsTeamManager</h3>
           <p class="project-desc">Web app for running a sports team: players, trainings, attendance, matches and stats. Layered architecture with separate admin, coach and player roles, plus unit tests for the admin part.</p>
           <div class="project-tags">
             <span class="tag csharp">ASP.NET Core MVC</span>
@@ -275,15 +277,18 @@
 
         <div class="project-card reveal-up" style="--delay: 200ms">
           <div class="project-glow"></div>
+          <div class="project-visual visual-portal">
+            <div class="flow"><span>Ionic</span><i aria-hidden="true">→</i><span>Firestore</span></div>
+            <small>works offline</small>
+          </div>
           <div class="project-header">
-            <div class="project-icon">📱</div>
+            <h3 class="project-title">Team Portal</h3>
             <div class="project-links">
               <a href="https://github.com/PavelJ04/team-portal" target="_blank" rel="noopener" title="Source Code">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
               </a>
             </div>
           </div>
-          <h3 class="project-title">Team Portal</h3>
           <p class="project-desc">Mobile app for a sports team, built with a classmate. Players sign up for events, vote in polls and pay membership fees with a Czech QR payment. Works offline and sends reminders before events.</p>
           <div class="project-tags">
             <span class="tag angular">Angular</span>
@@ -294,15 +299,18 @@
 
         <div class="project-card reveal-up" style="--delay: 300ms">
           <div class="project-glow"></div>
+          <div class="project-visual visual-crypto">
+            <div class="flow"><span>C = (a·P + b) mod 26</span></div>
+            <small>affine cipher, one of five apps</small>
+          </div>
           <div class="project-header">
-            <div class="project-icon">🔐</div>
+            <h3 class="project-title">Cryptography in C#</h3>
             <div class="project-links">
               <a href="https://github.com/Davestastny/cryptography-csharp" target="_blank" rel="noopener" title="Source Code">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
               </a>
             </div>
           </div>
-          <h3 class="project-title">Cryptography in C#</h3>
           <p class="project-desc">Five desktop apps for a cryptology course: affine, Playfair and ADFGVX ciphers, RSA with Miller–Rabin key generation, and a file signature using my own SHA3-512 implementation.</p>
           <div class="project-tags">
             <span class="tag csharp">C#</span>
@@ -330,7 +338,7 @@
       </div>
       <div class="timeline">
 
-        <div class="timeline-item reveal-left">
+        <div class="timeline-item reveal-up">
           <div class="timeline-dot"></div>
           <div class="timeline-date">2020</div>
           <div class="timeline-card">
@@ -344,7 +352,7 @@
           </div>
         </div>
 
-        <div class="timeline-item reveal-right">
+        <div class="timeline-item reveal-up">
           <div class="timeline-dot"></div>
           <div class="timeline-date">2024</div>
           <div class="timeline-card">
@@ -357,7 +365,7 @@
           </div>
         </div>
 
-        <div class="timeline-item reveal-left">
+        <div class="timeline-item reveal-up">
           <div class="timeline-dot"></div>
           <div class="timeline-date">2024</div>
           <div class="timeline-card">
@@ -370,7 +378,7 @@
           </div>
         </div>
 
-        <div class="timeline-item reveal-right active">
+        <div class="timeline-item reveal-up active">
           <div class="timeline-dot pulse"></div>
           <div class="timeline-date">Now</div>
           <div class="timeline-card current">

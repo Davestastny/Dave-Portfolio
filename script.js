@@ -4,38 +4,6 @@
 
 'use strict';
 
-/* ─── 1. CUSTOM CURSOR ──────────────────────────────────────── */
-const cursor      = document.getElementById('cursor');
-const curFollower = document.getElementById('cursorFollower');
-
-let mouseX = 0, mouseY = 0, follX = 0, follY = 0;
-
-document.addEventListener('mousemove', e => {
-  mouseX = e.clientX; mouseY = e.clientY;
-  cursor.style.left = mouseX + 'px';
-  cursor.style.top  = mouseY + 'px';
-});
-
-(function animateCursor() {
-  follX += (mouseX - follX) * 0.12;
-  follY += (mouseY - follY) * 0.12;
-  curFollower.style.left = follX + 'px';
-  curFollower.style.top  = follY + 'px';
-  requestAnimationFrame(animateCursor);
-})();
-
-document.querySelectorAll('a, button, .skill-card, .project-card').forEach(el => {
-  el.addEventListener('mouseenter', () => {
-    cursor.classList.add('hovered');
-    curFollower.classList.add('hovered');
-  });
-  el.addEventListener('mouseleave', () => {
-    cursor.classList.remove('hovered');
-    curFollower.classList.remove('hovered');
-  });
-});
-
-
 /* ─── 2. SMOOTH SCROLL ──────────────────────────────────────── */
 document.querySelectorAll('a[href^="#"]').forEach(link => {
   link.addEventListener('click', e => {
