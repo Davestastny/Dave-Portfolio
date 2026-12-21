@@ -997,3 +997,4 @@ body {
 
 /* Contact without form */
 .contact-grid.contact-single { grid-template-columns: 1fr; max-width: 640px; margin: 0 auto; }
+.avatar-inner.avatar-blank { background: #000; }
